@@ -95,16 +95,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "receptor-google-apps-script",
     "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
+    "uptime": "48.22%",
+    "uptimeDay": "48.22%",
+    "uptimeWeek": "48.22%",
+    "uptimeMonth": "48.22%",
+    "uptimeYear": "48.22%",
     "time": 0,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
     "timeYear": 0,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-08": 0
+    }
   }
 ]
