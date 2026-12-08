@@ -1,21 +1,23 @@
 # Upptime de NeuroLink (8 dic 2026). Revisa cada 5 minutos, desde GitHub (no depende del Mac), que las páginas públicas respondan.
 # Si una se cae, abre un "issue" en este repositorio y GitHub manda un correo. La consola y el portal de horas NO se listan aquí
 # (son privados). El receptor va como secreto RECEPTOR_URL para que su dirección no salga en la página de estado.
-owner: Ubushisas
+owner: pmarquezg20
 repo: neurolink-estado
 sites:
   - name: Web (inicio)
     url: https://neurolinkbpo.com
   - name: Trabaja con nosotros
     url: https://neurolinkbpo.com/careers
+  - name: Video (About)
+    url: https://neurolinkbpo.com/about
   - name: Agendar llamada
-    url: https://neurolinkbpo.com/agenda
+    url: https://neurolinkbpo.com/book
   - name: Firma de contratos
     url: https://neurolinkbpo.com/sign
   - name: Receptor (Google Apps Script)
     url: $RECEPTOR_URL
 assignees:
-  - Ubushisas
+  - pmarquezg20
 status-website:
   baseUrl: /neurolink-estado
   name: NeuroLink · Estado
